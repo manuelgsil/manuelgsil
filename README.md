@@ -4,7 +4,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=FF2D20&center=true&vCenter=true&width=500&lines=Desarrollador+PHP+%26+Laravel;Sevilla%2C+Espa%C3%B1a" alt="Typing SVG" />
 </p>
 
-Desarrollo web por oficio, Literaturas Comparadas por vocación — lo mío da de comer y lo otro me apasiona.
+Programo para vivir. También estudio Literaturas Comparadas, porque me gusta de verdad.
 
 ### Stack
 <p align="left">
