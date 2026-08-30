@@ -1,10 +1,10 @@
 <h1 align="center">Manuel Guillén 👋</h1>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=FF2D20&center=true&vCenter=true&width=500&lines=Desarrollador+PHP+%26+Laravel;Sevilla%2C+Espa%C3%B1a;Ex+Literaturas+Comparadas" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=FF2D20&center=true&vCenter=true&width=500&lines=Desarrollador+PHP+%26+Laravel;Sevilla%2C+Espa%C3%B1a" alt="Typing SVG" />
 </p>
 
-Vengo de Literaturas Comparadas y acabé metido en desarrollo web — el giro de carrera más raro que me pudo pasar, y el mejor.
+Desarrollo web por oficio, Literaturas Comparadas por vocación — lo mío da de comer y lo otro me apasiona.
 
 ### Stack
 <p align="left">
