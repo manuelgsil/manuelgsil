@@ -1,7 +1,7 @@
 <h1 align="center">Manuel Guillén</h1>
 <p align="center">Desarrollador PHP & Laravel · Sevilla</p>
 
-Actualmente en el **Consejo Andaluz de Veterinarios**, migrando sus sistemas a Laravel 8.3 y manteniendo código PHP legacy.
+Vengo de Literaturas Comparadas y acabé metido en desarrollo web — el giro de carrera más raro que me pudo pasar, y el mejor.
 
 ### Stack
 <p align="left">
