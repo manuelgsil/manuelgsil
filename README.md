@@ -1,7 +1,7 @@
 <h1 align="center">Manuel Guillén</h1>
 <p align="center">Desarrollador PHP & Laravel · Sevilla</p>
 
-Vengo de Literaturas Comparadas y acabé metido en desarrollo web — el giro de carrera más raro que me pudo pasar, y el mejor.
+Vengo de Literaturas Comparadas y acabé metido en desarrollo web.
 
 ### Stack
 <p align="left">
